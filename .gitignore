@@ -1,0 +1,12 @@
+# Never commit game binaries, archives, or secrets
+*.iso
+*.bin
+*.exe
+*.dll
+*.assets
+*.resS
+*.pdb
+*.env
+*token*
+__pycache__/
+venv/
