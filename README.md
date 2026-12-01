@@ -37,6 +37,9 @@ flowchart TD
 
 ## ساختار مستندات این مخزن
 
+* 📄 **[راهنمای تیم‌محور، صرفه‌جویی توکن و QA](docs/team-workflow.md)** — نحوهٔ راه‌اندازی MCP اختصاصی `desperados3-index`، قالب Mod سی‌شارپ (`mod_template/`) و تقسیم کار بین ۴ اکانت.
+* 🔌 **[MCP اختصاصی `desperados3-index`](mcp/desperados3_index_mcp.py)** — جستجو و خواندن دقیق `43,904` سمبل C# با حداقل مصرف توکن (همراه با `scripts/build_index.py` و `scripts/setup_env.sh`).
+* 🧩 **[قالب آماده Mod سی‌شارپ (`mod_template/`)](mod_template/Desperados3.ModTemplate.csproj)** — آمادهٔ بیلد مستقیم با `dotnet build` روی DLLهای بازی.
 * 📄 **[تحلیل کامل DLLهای نیتیو C / C++](docs/native-dlls.md)** — بررسی تمام `12` فایل DLL نیتیو (`10` فایل یکتا)، هش SHA-256، ایمپورت‌ها و اکسپورت‌ها با `REA` و ارتباط `DllImport`ها.
 * 📄 **[تحلیل اسمبلی‌های C# / .NET](docs/managed-assemblies.md)** — آمار کامل `10` اسمبلی دیکامپایل‌شده، خروجی `REA inspect_managed_artifact` و ساختار کدهای بازی.
 * 📄 **[فهرست‌برداری کامل Assetهای Unity (صدا، انیمیشن، مدل)](docs/unity-assets.md)** — نتایج اسکن `398` فایل Asset (`18 GB`) و `7,722,975` آبجکت با `UnityPy 1.25.4` بدون خطا.
